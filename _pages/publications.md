@@ -21,7 +21,7 @@ author_profile: true
     <a href="#" class="pub-nolink" target="_blank" rel="noopener">From Soft to Hard: How AI Transforms Bank Information Production in Mortgages</a>
   </div>
   <div class="pub-authors">with Allen N. Berger, Omrane Guedhami, Raluca A. Roman</div>
-  <div class="pub-badges"><span class="pub-status-badge">Under Review of Journal of Finance</span></div>
+  <div class="pub-badges"><span class="pub-status-badge">Under Review</span></div>
   <p class="pub-abstract"><strong>Abstract:</strong> We open the black box of AI in banking and identify the information-production mechanism: AI converts soft information into hard-information signals. Linking HMDA mortgage applications (2018–2024) to bank-level AI patent and employee measures, we show that AI adoption reduces denials by 4.7 percentage points, with the reduction concentrated in soft-information denials while hard-information denials are largely unchanged. Among denied applicants, soft-information denials fall by 12.4 percentage points, a 34.5% decline. Effects are strongest where soft information is most salient. Non-bank mortgage companies, despite higher AI intensity, exhibit no parallel effects, confirming the mechanism operates through bank-specific relationship-based soft-information infrastructure.</p>
   <div class="pub-conf"><strong>Presentations:</strong> EasternFA 2027 (scheduled)</div>
 </div>
