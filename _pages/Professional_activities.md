@@ -8,6 +8,11 @@ author_profile: true
 <h2 class="activity-main-header">Presentations and Seminars</h2>
 <p class="activity-note">* Indicates presentation by coauthor</p>
 
+<div class="activity-year-header">2027</div>
+<ul class="activity-list">
+  <li>EasternFA</li>
+</ul>
+
 <div class="activity-year-header">2026</div>
 <ul class="activity-list">
   <li>FMA (&times;2)</li>
